@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lulutvai1110-create.github.io/nova-creator-studio/sitemap.xml
